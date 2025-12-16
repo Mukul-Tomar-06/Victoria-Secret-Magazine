@@ -1,0 +1,88 @@
+/* Contact Section */
+.contact {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 40px 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Form Container */
+.form {
+    width: 400px;
+    background: #cacccc;
+    padding: 25px;
+    border-radius: 12px;
+    border: 2px solid #444;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Form Layout */
+.form form {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+/* Labels */
+.form label {
+    font-size: 18px;
+    font-weight: bold;
+    text-align: left;
+}
+
+/* Inputs & Select */
+.form input,
+.form select,
+.form textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: 1px solid #666;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+/* Focus Effect */
+.form input:focus,
+.form select:focus,
+.form textarea:focus {
+    border-color: #000;
+    background-color: #fff;
+}
+
+/* Textarea */
+.form textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+.form button{
+    width: 160px;
+    padding: 10px 10px;
+    height: 40px;
+    margin: 0 auto;
+    background-color:#00ff37;
+    font-size: 20px;
+    font-weight: lighter;
+    cursor: pointer;
+}
+.form button:hover{
+    background-color: #1d7530;
+    color: #000000;
+}
+/* Responsive */
+@media (max-width: 420px) {
+    .form {
+        width: 90%;
+        padding: 20px;
+    }
+    .form label {
+        font-size: 16px;
+    }
+    .form input,
+    .form select,
+    .form textarea {
+        font-size: 15px;
+    }
+}

@@ -1,0 +1,88 @@
+.about-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem 1rem 2rem;  /* 🔥 fix overlapping */
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  line-height: 1.8;
+  color: #222;
+}
+
+/* Main Heading */
+.main-line h1 {
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+  margin-bottom: 2rem;
+  color: black;
+}
+
+/* Paragraph Section */
+.paragraph p {
+  margin-bottom: 1.5rem;
+  text-align:left;
+  /* text-align-last: center; */
+  font-size: 1.1rem;
+
+}
+
+/* Story Section */
+.story h1 {
+  font-size: 1.8rem;
+  margin: 2rem 0 1rem;
+  color: black;
+}
+
+.story p {
+  margin-bottom: 1.2rem;
+  text-align: left;
+  /* text-align-last: center; */
+  font-size: 1.1rem;
+
+}
+
+/* Default single images */
+.story img {
+  display: block;
+  margin: 1.5rem auto;
+  width: 100%;
+  max-width: 700px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.image-row {
+  display: flex;
+  gap: 15px;          /* space between images */
+  justify-content: center;  /* center the row (optional) */
+  margin: 20px 0;
+}
+
+.image-row img {
+  width: 30%;           /* make all 3 fit in one row */
+  border-radius: 6px;   /* optional nice rounded corners */
+  object-fit: cover;
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .about-container {
+    padding: 11rem 1rem 2rem; /* extra top space for small screens */
+  }
+
+  .main-line h1 {
+    font-size: 2rem;
+  }
+
+  .story h1 {
+    font-size: 1.4rem;
+  }
+
+  .three-images-row {
+    flex-direction: column;
+  }
+
+  .three-images-row img {
+    max-width: 90%;
+  }
+}

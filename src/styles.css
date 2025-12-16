@@ -1,1 +1,71 @@
 /* You can add global styles to this file, and also import other style files */
+/* Default reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+  height: 100%; /* added */
+}
+
+/* Global font */
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  min-height: 100vh; /* added */
+  display: flex; /* added */
+  flex-direction: column; /* added */
+}
+
+/* Page content area pushes footer down */
+app-root, main {
+  display: flex;
+  flex-direction: column;
+  flex: 1; /* added */
+}
+
+/* Center text globally when required */
+.text-center {
+  text-align: center;
+}
+
+/* Flex center (for centering items horizontally & vertically) */
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Global button style */
+button {
+  background-color: #1e90ff;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #0071e3;
+}
+
+/* Image responsive */
+img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* Container class for layout */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 15px;
+}

@@ -1,0 +1,27 @@
+<div class="contact">
+<div class="form">
+<form [formGroup]="form" (ngSubmit)="submitForm()">
+    <label>Name: </label>
+    <input type="text" placeholder="Your Name" formControlName="name">
+    <br><br>
+    <label>Email: </label>
+    <input type="text" placeholder="Your Email" formControlName="email">
+    <br><br>
+    <label>Contact Number:  </label>
+    <input type="number" placeholder="Your Number" formControlName="contact">
+    <br><br>
+    <label>Gender: </label>
+    <select formControlName="gender">
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+        <option value="Other">Other</option>
+    </select>   
+    <br><br>
+    <label>Give Your Feedback</label>
+    <textarea  rows="10" placeholder="Type Here" formControlName="feedback"></textarea>
+    <br><br>
+    <button type="submit">Submit</button>
+</form>
+</div>
+
+</div>

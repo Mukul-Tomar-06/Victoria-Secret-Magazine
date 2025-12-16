@@ -1,0 +1,99 @@
+.victoria {
+  margin-top: 20px;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column; /* video on top and holiday section below */
+}
+
+/* Video – full width */
+.front video {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+  border-radius: 0;
+  margin: 20px;
+}
+.holiday {
+  text-align: center;
+  padding: 30px 0;
+}
+
+.holiday h1 {
+  font-size: 2rem;
+  color: black;
+  margin-bottom: 20px;
+  font-weight: lighter;
+}
+
+.holiday-images {
+  display: flex;
+  flex-direction: row;   /* 🔥 Forces images in a row */
+  justify-content: center;
+  gap: 20px;             /* Space between images */
+}
+
+.holiday-images img {
+  width: 300px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.cover {
+  margin: 20px;
+  width: 100%;
+  height: 600px;
+  overflow: hidden; /* prevents overflow while covering */
+}
+
+.cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* 🔥 fills container like a poster / banner */
+  border-radius: 0;
+}
+
+.gift {
+  margin: 20px;
+  width: 100%;
+  height: 600px;
+  overflow: hidden; /* prevents overflow while covering */
+}
+
+.gift img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* 🔥 fills container like a poster / banner */
+  border-radius: 0;
+}
+
+.card {
+  margin: 20px;
+  width: 100%;
+  height: 400px;
+  overflow: hidden; /* prevents overflow while covering */
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* 🔥 fills container like a poster / banner */
+  border-radius: 0;
+}
+
+.service {
+  margin: 20px;
+  width: 100%;
+  height: 300px;
+  overflow: hidden; /* prevents overflow while covering */
+}
+
+.service img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* 🔥 fills container like a poster / banner */
+  border-radius: 0;
+}
+

@@ -1,0 +1,46 @@
+<div class="model">
+  <h1>VICTORIA`S SECRET</h1>
+
+<p>
+  <span
+    style="color: black; font-size: 4rem; font-weight: bold; position: relative; top: 20px; line-height: 1;"
+  >
+    T
+  </span>
+  he <b><u>Victoria’s Secret fashion show</u></b> has never been short on familiar
+  faces. Since its inception 30 years ago, the runway has welcomed the biggest
+  names in the world of modeling, from Naomi Campbell, Helena Christensen,
+  Tyra Banks, Heidi Klum, and Gisele Bündchen in the ’90s to Karlie Kloss,
+  Martha Hunt, Lily Aldridge, and the Hadid sisters in the 2010s.
+  <br /><br />
+  After a six-year break, the event returned last year under new direction and
+  with a fresh lineup of angels, including Alex Consani, Ashley Graham, and
+  Paloma Elsesser—all of whom returned for the 2025 edition. Joined by
+  veterans and fresh faces alike, the supermodels walked the runway alongside
+  Candice Swanepoel, Adriana Lima, Alessandra Ambrosio, Barbara Palvin, and
+  Stella Maxwell, as well as Olympic gymnast Suni Lee and WNBA star Angel
+  Reese, the first professional athletes to get their wings.
+  <br /><br />
+  On the performance side, Missy Elliott, Karol G, Madison Beer, and K-pop
+  group Twice made their VS debuts (marking a second consecutive year of
+  all-female performers), joining a list of previous artists like Taylor Swift,
+  Selena Gomez, Rihanna, and Harry Styles. Front row, Sarah Jessica Parker and
+  Jodie Turner-Smith joined the celebrations.
+  <br /><br />
+  (For a guide on how to watch a recording of the show, click here.)
+  <br /><br />
+  Ahead, see all the runway looks from the 2025 Victoria’s Secret fashion show,
+  from Gigi Hadid’s floral coat and Barbie Ferreira’s red set to all the golden
+  headpieces and pink wings.
+</p>
+
+ <div class="model-gallery">
+  @for (m of models; track m.id) {
+    <div class="model-card">
+      <img [src]="m.img" [alt]="m.name" />
+      <p>{{ m.id }} <br> {{ m.name }}</p>
+    </div>
+  }
+</div>
+
+</div>

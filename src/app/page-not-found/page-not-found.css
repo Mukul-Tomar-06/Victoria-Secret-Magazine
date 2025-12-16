@@ -1,0 +1,29 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f5f5f5;  /* soft background */
+    font-family: Arial, sans-serif;
+}
+
+.error {
+    text-align: center;
+}
+
+.error span {
+    font-size: 120px;     /* bigger than h1 */
+    font-weight: bold;
+    color: #ff4b4b;       /* attractive red */
+    display: block;
+    line-height: 1;
+}
+
+.error h1 {
+    font-size: 28px;
+    font-weight: 300;
+    color: #333;
+    margin-top: 10px;
+}
+
